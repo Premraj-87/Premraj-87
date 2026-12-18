@@ -15,26 +15,43 @@
 </div>
 
  About Me
-<table>
-<tr>
 
-<td width="60%" valign="top">
+<table>
+ 
+  <tr>
+    <td width="24%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/OPERATOR-PHOTO-000000?style=flat-square&logo=github&logoColor=00FF41" alt="My Photo" />
+      <br/><br/>
+      <!-- Yahan APNI PHOTO ka link replace kar dena -->
+      <img src="YOUR_PHOTO_LINK_HERE" width="100%" style="border-radius:10px" alt="Prem Raj Anand"/>
+    </td>
+    <td width="50%" valign="top">
 
 Frontend Developer passionate about creating modern, responsive, and user-friendly web experiences.  
 Currently focused on mastering the MERN Stack while continuously improving my skills in frontend architecture, UI design, performance optimization, and clean code practices.
 
 I enjoy turning ideas into interactive interfaces and building projects that combine creativity with functionality. Always exploring new technologies and refining my development workflow to create better digital experiences.
 
-Email: **premrajanand91@gmail.com**
+<br/>
+
+<a href="mailto:premrajanand91@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-premrajanand91%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email" />
+</a>
 
 </td>
-
-
-<td width="40%" align="center">
-  <img src="https://i.pinimg.com/originals/0f/85/3d/0f853d64f1dde6d84aa37a2790a6bcde.gif" width="85%" style="border-radius:10px"/>
-</td>
-</tr>
+    <td width="26%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/AVATAR-LIVE_FEED-000000?style=flat-square&logo=statuspage&logoColor=00FF41" alt="Live Feed" />
+      <br/><br/>
+      <img src="https://i.pinimg.com/originals/0f/85/3d/0f853d64f1dde6d84aa37a2790a6bcde.gif" width="100%" style="border-radius:10px"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=1&pause=999999&color=00FF41&center=true&vCenter=true&width=850&height=22&lines=HP+100%2F100++++%7C++++%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91++++%7C++++AP+90%2F90" alt="Status Bar" />
+    </td>
+  </tr>
 </table>
+
 
 Languages & Tools
 <p align="left">
