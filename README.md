@@ -3,8 +3,13 @@
 <!-- Cyberpunk -->
 <div align="center">
 
-<img width="100%" 
-     src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=1000&lines=System+Booting...;Hello,+I+am+Prem+Raj+Anand;MERN+Stack+Developer;Focused+on+Building+Web+Experiences;Always+Learning,+Always+Creating..." />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=4&width=800" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2000&pause=500&color=00FF41&center=true&vCenter=true&width=600&height=28&lines=%E2%96%91%E2%96%92%E2%96%93%E2%96%88+SYSTEM+SIGNAL%3A+STRONG+%E2%96%88%E2%96%93%E2%96%92%E2%96%91;%E2%96%91%E2%96%92%E2%96%93%E2%96%88+ACTIVE+IN+MERN+ECOSYSTEM+%E2%96%88%E2%96%93%E2%96%92%E2%96%91" />
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00FF41,100:000000&height=4&width=800" />
+</p>
 
 
 </div>
@@ -60,6 +65,7 @@ I enjoy turning ideas into interactive interfaces and building projects that com
 </table>
 
 
+
 <table>
   <tr>
     <td>
@@ -99,11 +105,6 @@ I enjoy turning ideas into interactive interfaces and building projects that com
 | **Yoga Website** | Built to practice modern frontend development and create a real-world wellness website UI with strong focus on design consistency, responsiveness, and user experience. | [ Live Demo](https://yogawebsite-one.vercel.app/) |
 
 
- Complete Developer Dashboard
- 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Premraj-87&theme=react-dark&hide_border=true&area=true" />
-</p>
 
  <table>
   <tr>
