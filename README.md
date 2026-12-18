@@ -14,7 +14,14 @@
 
 </div>
 
- About Me
+<table>
+  <tr>
+    <td>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1&pause=999999&color=00FF41&center=true&vCenter=true&width=200&height=30&lines=About+Me" alt="About Me" />
+    </td>
+  </tr>
+</table>
+
 
 <table>
  
@@ -53,7 +60,14 @@ I enjoy turning ideas into interactive interfaces and building projects that com
 </table>
 
 
-Languages & Tools
+<table>
+  <tr>
+    <td>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1&pause=999999&color=00FF41&center=true&vCenter=true&width=260&height=30&lines=Languages+%26+Tools" alt="Languages & Tools" />
+    </td>
+  </tr>
+</table>
+
 <p align="left">
   <img src="https://img.shields.io/badge/React-1E3A8A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/JavaScript-1E40AF?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
@@ -69,7 +83,14 @@ Languages & Tools
 
 
 
- Top Projects
+<table>
+  <tr>
+    <td>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1&pause=999999&color=00FF41&center=true&vCenter=true&width=220&height=30&lines=Top+Projects" alt="Top Projects" />
+    </td>
+  </tr>
+</table>
+
 | Project | Description | Live |
 |-----------|----------------|---------|
 | **Tech Store** | Explore premium devices, smart accessories, and essential gear built for modern living. | [Live Demo](https://tech-store-no1udzy0s-prem-raj-anands-projects.vercel.app/) |
@@ -84,7 +105,14 @@ Languages & Tools
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Premraj-87&theme=react-dark&hide_border=true&area=true" />
 </p>
 
- Connect With Me
+ <table>
+  <tr>
+    <td>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1&pause=999999&color=00FF41&center=true&vCenter=true&width=240&height=30&lines=Connect+With+Me" alt="Connect With Me" />
+    </td>
+  </tr>
+</table>
+
 
 <p align="left">
 
