@@ -1,4 +1,4 @@
-<div align="left">
+
 
 <!-- Cyberpunk -->
 <div align="center">
@@ -13,9 +13,10 @@
 
 
 </div>
+<p align="center">
+  <img src="./.github/workflows/hud.svg" width="100%" alt="Developer HUD" />
+</p>
 
-
-<img width="100%" src="https://raw.githubusercontent.com/Premraj-87/Premraj-87/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
 
@@ -132,4 +133,7 @@ I enjoy turning ideas into interactive interfaces and building projects that com
 <div>
 <img src="https://i.pinimg.com/1200x/52/03/8f/52038f213fb57f01d95f9e91f4977ca4.jpg" 
      style="width:100%; height:40%;" />
+
+<!--game-->
+<img width="100%" src="https://raw.githubusercontent.com/Premraj-87/Premraj-87/output/github-contribution-grid-snake-dark.svg"/>
 
