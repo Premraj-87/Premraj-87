@@ -1,1 +1,109 @@
 
+<svg width="860" height="200" viewBox="0 0 860 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#00FF41" fill-opacity="0.04" />
+    </pattern>
+
+    
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .title { font-family: 'Fira Code', 'Courier New', monospace; font-size: 15px; font-weight: 700; fill: #00FF41; }
+      .sub { font-family: 'Fira Code', 'Courier New', monospace; font-size: 11px; fill: #00FF41; opacity: 0.8; }
+      .dim { font-family: 'Fira Code', 'Courier New', monospace; font-size: 10px; fill: #00FF41; opacity: 0.55; }
+      .blink { animation: blink 1.1s step-end infinite; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .sweep { transform-origin: 105px 105px; animation: spin 4s linear infinite; }
+      .wave { stroke-dasharray: 900; stroke-dashoffset: 900; animation: dash 3.5s linear infinite; }
+
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes dash {
+        0% { stroke-dashoffset: 900; }
+        50% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -900; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="860" height="200" rx="10" fill="#050805" />
+  <rect width="860" height="200" rx="10" fill="url(#scanlines)" />
+
+  
+  <rect x="8" y="8" width="844" height="184" rx="8" stroke="#00FF41" stroke-opacity="0.35" stroke-width="1.5" />
+  
+  <path d="M8 28 L8 8 L28 8" stroke="#00FF41" stroke-width="2.5" filter="url(#glow)" />
+  <path d="M832 8 L852 8 L852 28" stroke="#00FF41" stroke-width="2.5" filter="url(#glow)" />
+  <path d="M8 172 L8 192 L28 192" stroke="#00FF41" stroke-width="2.5" filter="url(#glow)" />
+  <path d="M832 192 L852 192 L852 172" stroke="#00FF41" stroke-width="2.5" filter="url(#glow)" />
+
+  
+  <line x1="20" y1="34" x2="840" y2="34" stroke="#00FF41" stroke-opacity="0.25" stroke-width="1" />
+  <circle cx="32" cy="21" r="4.5" fill="#00FF41" class="pulse" filter="url(#glow)" />
+  <text x="45" y="25" class="sub">SYS.HUD // PREM_RAJ_ANAND</text>
+  <text x="720" y="25" class="sub">STATUS: ONLINE</text>
+
+  
+  <g>
+    <circle cx="105" cy="105" r="52" stroke="#00FF41" stroke-opacity="0.3" stroke-width="1" />
+    <circle cx="105" cy="105" r="34" stroke="#00FF41" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="3 3" />
+    <circle cx="105" cy="105" r="16" stroke="#00FF41" stroke-opacity="0.2" stroke-width="1" />
+    <line x1="53" y1="105" x2="157" y2="105" stroke="#00FF41" stroke-opacity="0.2" stroke-width="1" />
+    <line x1="105" y1="53" x2="105" y2="157" stroke="#00FF41" stroke-opacity="0.2" stroke-width="1" />
+    
+    <g class="sweep">
+      <line x1="105" y1="105" x2="157" y2="105" stroke="#00FF41" stroke-width="2" filter="url(#glow)" />
+      <path d="M105 105 L157 105 A52 52 0 0 0 142 68 Z" fill="url(#radarSweep)" opacity="0.45" />
+    </g>
+    <circle cx="128" cy="86" r="2.5" fill="#00FF41" class="blink" />
+    <circle cx="88" cy="122" r="2" fill="#00FF41" class="pulse" />
+    <text x="105" y="175" text-anchor="middle" class="dim">RADAR // ACTIVE</text>
+  </g>
+
+  
+  <line x1="190" y1="48" x2="190" y2="176" stroke="#00FF41" stroke-opacity="0.2" stroke-width="1" />
+
+  
+  <text x="215" y="66" class="title">&gt; MERN_STACK_TELEMETRY<tspan class="blink">_</tspan></text>
+  <text x="215" y="84" class="dim">SIGNAL: React | JavaScript | Tailwind | Node.js | MongoDB</text>
+
+  
+  <rect x="215" y="96" width="420" height="58" rx="4" fill="#00FF41" fill-opacity="0.03" stroke="#00FF41" stroke-opacity="0.25" />
+  <line x1="215" y1="125" x2="635" y2="125" stroke="#00FF41" stroke-opacity="0.12" stroke-dasharray="4 4" />
+  
+  <path class="wave" d="M215 125 L265 125 L280 112 L292 140 L306 102 L320 146 L332 125 L395 125 L410 115 L420 135 L435 104 L448 144 L460 125 L525 125 L540 110 L552 142 L566 106 L580 138 L592 125 L635 125" stroke="#00FF41" stroke-width="2" fill="none" filter="url(#glow)" />
+  <text x="215" y="175" class="dim">MODE: BUILD // OPTIMIZE // SHIP</text>
+
+  
+  <line x1="660" y1="48" x2="660" y2="176" stroke="#00FF41" stroke-opacity="0.2" stroke-width="1" />
+
+  
+  <text x="682" y="68" class="sub">[ DIAGNOSTICS ]</text>
+  <text x="682" y="94" class="dim">UI_ARCH</text>
+  <rect x="682" y="100" width="145" height="6" rx="2" fill="#00FF41" fill-opacity="0.15" />
+  <rect x="682" y="100" width="130" height="6" rx="2" fill="#00FF41" filter="url(#glow)" />
+
+  <text x="682" y="126" class="dim">MERN_CORE</text>
+  <rect x="682" y="132" width="145" height="6" rx="2" fill="#00FF41" fill-opacity="0.15" />
+  <rect x="682" y="132" width="112" height="6" rx="2" fill="#00FF41" filter="url(#glow)" />
+
+  <text x="682" y="158" class="dim">UPTIME</text>
+  <rect x="682" y="164" width="145" height="6" rx="2" fill="#00FF41" fill-opacity="0.15" />
+  <rect x="682" y="164" width="138" height="6" rx="2" fill="#00FF41" filter="url(#glow)" />
+</svg>
