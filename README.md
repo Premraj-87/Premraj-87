@@ -42,7 +42,7 @@ I enjoy turning ideas into interactive interfaces and building projects that com
     <td width="26%" align="center" valign="middle">
       
 <br/><br/>
-      <img src="https://i.pinimg.com/originals/0f/85/3d/0f853d64f1dde6d84aa37a2790a6bcde.gif" width="100%" style="border-radius:10px"/>
+      <img src="https://i.pinimg.com/originals/19/81/0b/19810b5cfb949e7bd8751baa96665c3c.gif" width="100%" style="border-radius:10px"/>
     </td>
   </tr>
   <tr>
