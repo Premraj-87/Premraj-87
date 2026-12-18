@@ -20,10 +20,10 @@
  
   <tr>
     <td width="24%" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/OPERATOR-PHOTO-000000?style=flat-square&logo=github&logoColor=00FF41" alt="My Photo" />
-      <br/><br/>
+      
+ <br/><br/>
       <!-- Yahan APNI PHOTO ka link replace kar dena -->
-      <img src="YOUR_PHOTO_LINK_HERE" width="100%" style="border-radius:10px" alt="Prem Raj Anand"/>
+      <img src="https://in.pinterest.com/pin/232639136989893649/" width="100%" style="border-radius:10px" alt="Prem Raj Anand"/>
     </td>
     <td width="50%" valign="top">
 
