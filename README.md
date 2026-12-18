@@ -40,8 +40,8 @@ I enjoy turning ideas into interactive interfaces and building projects that com
 
 </td>
     <td width="26%" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/AVATAR-LIVE_FEED-000000?style=flat-square&logo=statuspage&logoColor=00FF41" alt="Live Feed" />
-      <br/><br/>
+      
+<br/><br/>
       <img src="https://i.pinimg.com/originals/0f/85/3d/0f853d64f1dde6d84aa37a2790a6bcde.gif" width="100%" style="border-radius:10px"/>
     </td>
   </tr>
