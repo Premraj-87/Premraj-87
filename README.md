@@ -23,7 +23,7 @@
       
  <br/><br/>
       <!-- Yahan APNI PHOTO ka link replace kar dena -->
-      <img src="https://in.pinterest.com/pin/232639136989893649/" width="100%" style="border-radius:10px" alt="Prem Raj Anand"/>
+      <img src="https://i.pinimg.com/736x/7f/ef/63/7fef63196f6424e03349a886e6367e15.jpg" width="100%" height="100%" style="border-radius:10px" alt="Prem Raj Anand"/>
     </td>
     <td width="50%" valign="top">
 
